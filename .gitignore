@@ -1,0 +1,7 @@
+*.o
+*.elf
+*.iso
+*.hdd
+/isodir/
+.zig-cache/
+zig-out/
